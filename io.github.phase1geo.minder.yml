@@ -43,8 +43,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/phase1geo/Minder.git
-        tag: 3.1.1
-        commit: 45240ce975d6f08731042ecf5b7f42fd861dc6af
+        tag: 3.1.2
+        commit: e66390181547109746158dc62e5888e50d5ad070
         x-checker-data:
           type: json
           url: https://api.github.com/repos/phase1geo/Minder/releases/latest
